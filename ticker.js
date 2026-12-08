@@ -1,6 +1,6 @@
 // ticker.js
 window.ABCOAST_TICKER = [
-  "Welcome Iain from the UK!",
-  "New tail-to-tail bags being processed for this quarter.",
+  "Welcome to the vistors from the UK office!",
+  "BHSO full go-live coming in January.",
   "Welcome to ABCOAST Aviation Services."
 ];
